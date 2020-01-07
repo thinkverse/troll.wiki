@@ -1,6 +1,6 @@
 # commands
 
-## /troll {type} {player}
+### /troll {type} {player} *optional*
 ### types
 ***
 #### slap
