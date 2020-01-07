@@ -17,8 +17,8 @@
 - player - playername
 - **damage** - boolean representing if lightning should damage target.
 - - default: true
-- - permission: troll.smite.damage
+- - permission: **troll.smite.damage**
 #### reload
 - player - playername
-permission:
-- troll.admin
+- permission:
+- - **troll.admin**
