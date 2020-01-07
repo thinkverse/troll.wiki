@@ -21,3 +21,14 @@ arguments:
 #### fling
 arguments:
 - player - playername
+#### smite
+arguments:
+- player - playername
+- **damage** - boolean representing is lightning should damage target.
+- - default: true
+- - permission: troll.smite.damage
+#### reload
+arguments:
+- player - playername
+permission:
+- troll.admin
